@@ -1,0 +1,25 @@
+{
+    "students":[
+        {
+            "id":1,
+            "name":"Janhavi",
+            "city":"Badlapur",
+            "email":"janu@gmail.com",
+            "age":21
+        },
+          {
+            "id":2,
+            "name":"Sukanya",
+            "city":"Amberanth",
+            "email":"sukanya@gmail.com",
+            "age":20
+        },
+          {
+            "id":3,
+            "name":"Sakshi",
+            "city":"Kalyan",
+            "email":"sakshi@gmail.com",
+            "age":22
+        }
+    ]
+}
